@@ -1,0 +1,6 @@
+{
+  "name": "Dellivery AI",
+  "description": "Intelligent multilingual NDR recovery agent with live TMS sandbox integration, WhatsApp-style customer chat, and operations dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
